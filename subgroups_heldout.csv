@@ -1,0 +1,9 @@
+rule,wracc_A,bubble_rate_A,support_B,bubble_rate_B,base_rate_B,lift_B
+streak3=last3clicks_same_topic,0.1132,0.824,1898,0.779,0.611,1.27
+dwell=glance AND streak3=last3clicks_same_topic AND click_rate_prev=>1.5/feed,0.0599,0.842,1001,0.821,0.611,1.34
+dwell=deep AND streak3=last3clicks_same_topic,0.0538,0.812,878,0.732,0.611,1.2
+rec=content AND click_rate_prev=>1.5/feed,0.0495,0.881,476,0.832,0.611,1.36
+behavior=random_clicker AND streak3=last3clicks_same_topic,0.0492,0.92,401,0.9,0.611,1.47
+rec=content_mmr AND streak3=last3clicks_same_topic,0.0477,0.944,412,0.959,0.611,1.57
+interest=World AND streak3=last3clicks_same_topic,0.0467,0.89,374,0.709,0.611,1.16
+rec=content AND streak3=last3clicks_same_topic,0.0461,0.917,398,0.872,0.611,1.43

@@ -1,0 +1,16 @@
+behavior,rec,dom_share,interest_share,entropy
+curious,content,0.871,0.609,0.455
+curious,content_explore,0.695,0.559,1.112
+curious,content_mmr,0.847,0.47,0.51
+curious,lsa_fast,0.874,0.638,0.44
+curious,random,0.412,0.222,1.767
+focused,content,0.847,0.724,0.498
+focused,content_explore,0.746,0.726,0.965
+focused,content_mmr,0.899,0.829,0.357
+focused,lsa_fast,0.839,0.764,0.557
+focused,random,0.416,0.259,1.754
+random_clicker,content,0.938,0.336,0.218
+random_clicker,content_explore,0.681,0.226,1.173
+random_clicker,content_mmr,0.893,0.335,0.375
+random_clicker,lsa_fast,0.868,0.252,0.433
+random_clicker,random,0.414,0.234,1.764

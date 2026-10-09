@@ -1,0 +1,9 @@
+quality,rule,size,bubble_rate,base_rate,lift
+0.1099,streak3=last3clicks_same_topic AND click_rate_prev=>1.5/feed,3707,0.806,0.6282,1.2832
+0.0647,dwell=glance AND streak3=last3clicks_same_topic AND click_rate_prev=>1.5/feed,1913,0.8312,0.6282,1.3231
+0.0479,rec=content_mmr AND streak3=last3clicks_same_topic,891,0.9506,0.6282,1.5133
+0.0452,dwell=deep AND streak3=last3clicks_same_topic AND click_rate_prev=>1.5/feed,1794,0.7793,0.6282,1.2405
+0.0446,rec=content_mmr AND click_rate_prev=>1.5/feed,1093,0.8728,0.6282,1.3895
+0.0443,behavior=random_clicker AND streak3=last3clicks_same_topic,938,0.9115,0.6282,1.4511
+0.0428,behavior=curious AND streak3=last3clicks_same_topic,1113,0.8589,0.6282,1.3674
+0.0427,rec=content AND click_rate_prev=>1.5/feed,1106,0.8599,0.6282,1.3688

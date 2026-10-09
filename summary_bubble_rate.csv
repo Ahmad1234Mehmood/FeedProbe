@@ -1,0 +1,16 @@
+behavior,rec,bubble_rate_steps3plus
+curious,content,0.867
+curious,content_explore,0.688
+curious,content_mmr,0.812
+curious,lsa_fast,0.924
+curious,random,0.014
+focused,content,0.837
+focused,content_explore,0.755
+focused,content_mmr,0.954
+focused,lsa_fast,0.834
+focused,random,0.005
+random_clicker,content,0.894
+random_clicker,content_explore,0.649
+random_clicker,content_mmr,0.867
+random_clicker,lsa_fast,0.766
+random_clicker,random,0.011
